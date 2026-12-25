@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.28",
+  "versionCode": 34,
+  "versionName": "0.29",
   "apk": "WatchAndrioS.apk",
-  "sha256": "476fa36e991817dfc7e2a3414504f4363382e483d2b336a4ef9025f6ba9a82ac",
-  "notes": "Correction : les pages Connexion, Santé, Journal et Réglages s'ouvrent ; « Mettre à jour l'appli » sur l'accueil."
+  "sha256": "06914b2f1ab75fdc1ff5f8a4486dcdd11dcdaf80e052ed4908f7a18f9af963fe",
+  "notes": "Composition corporelle (BIA) et stress dans Tests santé ; profil reçu de l'iPhone."
 }
