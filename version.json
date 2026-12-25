@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.29",
+  "versionCode": 35,
+  "versionName": "0.30",
   "apk": "WatchAndrioS.apk",
-  "sha256": "06914b2f1ab75fdc1ff5f8a4486dcdd11dcdaf80e052ed4908f7a18f9af963fe",
-  "notes": "Composition corporelle (BIA) et stress dans Tests santé ; profil reçu de l'iPhone."
+  "sha256": "02eaa52a35f0e578abd740340f65e341833ec69b03744c5105e9d37c8be2f4ff",
+  "notes": "Tests santé guidés : illustration, Démarrer, décompte de 5 s, résultat réussi ou raté ; la montre s'allume sur le test choisi dans l'iPhone."
 }
