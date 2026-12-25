@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.27",
+  "versionCode": 33,
+  "versionName": "0.28",
   "apk": "WatchAndrioS.apk",
-  "sha256": "c59768037c7e5a8787d6a9bfc870af3bdd99f1994bc102dc3235e3a8b8882df3",
-  "notes": "Appli en pages, tuile Ouvrir, compteur de notifications immédiat, parcours GPS des séances (randonnée ajoutée), mise à jour lançable depuis l'iPhone."
+  "sha256": "476fa36e991817dfc7e2a3414504f4363382e483d2b336a4ef9025f6ba9a82ac",
+  "notes": "Correction : les pages Connexion, Santé, Journal et Réglages s'ouvrent ; « Mettre à jour l'appli » sur l'accueil."
 }
