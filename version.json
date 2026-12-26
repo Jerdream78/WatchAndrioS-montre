@@ -2,6 +2,6 @@
   "versionCode": 37,
   "versionName": "0.32",
   "apk": "WatchAndrioS.apk",
-  "sha256": "a3dd2c8552c46ecdb1797d570b1b0f2e5b2071ec409623e3c48ecce6b7ea19ad",
+  "sha256": "0db0f25ec46d94eef4b15af62ea7dfb59f3b1b2be765ab92de6b3d734f570260",
   "notes": "Synchronisation avec l'iPhone qui ne reste plus bloquée : relance automatique de l'envoi si un paquet n'est pas confirmé."
 }
