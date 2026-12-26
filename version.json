@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.33",
+  "versionCode": 39,
+  "versionName": "0.34",
   "apk": "WatchAndrioS.apk",
-  "sha256": "13a7101b90547f916ecaa75aaaa13b12a588244cddc69d88cd9a38067b8b25e2",
-  "notes": "Montre plus légère avec beaucoup de mesures (moins de redémarrages), envoi qui ne tourne plus en boucle si l'iPhone n'écoute plus, journal des redémarrages."
+  "sha256": "99c9f8d1cedff4957a71a5872c58844d3152c3fc319bac778e694d870a3cbb8c",
+  "notes": "Corrige le plantage de l'appli à chaque envoi du résumé (trame trop grande) : fin des déconnexions et des synchros bloquées."
 }
