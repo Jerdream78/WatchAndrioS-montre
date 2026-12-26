@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.32",
+  "versionCode": 38,
+  "versionName": "0.33",
   "apk": "WatchAndrioS.apk",
-  "sha256": "0db0f25ec46d94eef4b15af62ea7dfb59f3b1b2be765ab92de6b3d734f570260",
-  "notes": "Synchronisation avec l'iPhone qui ne reste plus bloquée : relance automatique de l'envoi si un paquet n'est pas confirmé."
+  "sha256": "13a7101b90547f916ecaa75aaaa13b12a588244cddc69d88cd9a38067b8b25e2",
+  "notes": "Montre plus légère avec beaucoup de mesures (moins de redémarrages), envoi qui ne tourne plus en boucle si l'iPhone n'écoute plus, journal des redémarrages."
 }
