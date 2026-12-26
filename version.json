@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.30",
+  "versionCode": 36,
+  "versionName": "0.31",
   "apk": "WatchAndrioS.apk",
-  "sha256": "02eaa52a35f0e578abd740340f65e341833ec69b03744c5105e9d37c8be2f4ff",
-  "notes": "Tests santé guidés : illustration, Démarrer, décompte de 5 s, résultat réussi ou raté ; la montre s'allume sur le test choisi dans l'iPhone."
+  "sha256": "2fedea764f1803799c38f6baf888dc6e48edd4642ecee375940a6a089eafbf8f",
+  "notes": "Nuit gardée même si la batterie lâche, économie de batterie la nuit, journal de 7 jours envoyable à l'iPhone, GPS des séances noté dans le journal."
 }
