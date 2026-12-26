@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.31",
+  "versionCode": 37,
+  "versionName": "0.32",
   "apk": "WatchAndrioS.apk",
-  "sha256": "2fedea764f1803799c38f6baf888dc6e48edd4642ecee375940a6a089eafbf8f",
-  "notes": "Nuit gardée même si la batterie lâche, économie de batterie la nuit, journal de 7 jours envoyable à l'iPhone, GPS des séances noté dans le journal."
+  "sha256": "a3dd2c8552c46ecdb1797d570b1b0f2e5b2071ec409623e3c48ecce6b7ea19ad",
+  "notes": "Synchronisation avec l'iPhone qui ne reste plus bloquée : relance automatique de l'envoi si un paquet n'est pas confirmé."
 }
