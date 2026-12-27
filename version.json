@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "0.41",
+  "versionCode": 47,
+  "versionName": "0.42",
   "apk": "WatchAndrioS.apk",
-  "sha256": "badb5ddf2b1fc67a16fc4260553bcd3025823e6db35cbe7867cbdd5312192178",
-  "notes": "Trouver mon iPhone : demande mieux suivie (message clair si Health n'est pas ouverte sur l'iPhone, journal) · à utiliser avec Health 0.20"
+  "sha256": "2987e05892a7b45e20217a682ec7cde264955c9b58e3d2dd73c3e1dbe2ccb823",
+  "notes": "Trouver : bouton Faire sonner + rond rouge pour arrêter, confirmation de l'iPhone · nouveau cadran Watch AndrioS (4 styles, 8 couleurs, menu Cadrans) · à utiliser avec Health 0.21"
 }
