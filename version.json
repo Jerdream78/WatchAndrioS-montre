@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.36",
+  "versionCode": 42,
+  "versionName": "0.37",
   "apk": "WatchAndrioS.apk",
-  "sha256": "1ab645d8e1117b6c8ee0c452bbcb7ad3e32341268acf80e58d282db309efe873",
-  "notes": "Sommeil : la montre se réveille 5 s toutes les 5 min pour ne plus perdre de tranches la nuit. Contient aussi le nouveau design, les tuiles Trouver et Santé du jour, la complication Pas et les réglages batterie de la 0.35."
+  "sha256": "b17a72af1d7d9ccd6ecb48ae6c3d5cd82a023cabe928868bdaeb3c2c8af7de57",
+  "notes": "Retouches du design : chiffres plus grands dans les anneaux, barre et légende des phases qui ne sont plus coupées par l'écran rond, anneau des calories sur 2 500 kcal."
 }
