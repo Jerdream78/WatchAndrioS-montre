@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.44",
-  "apk": "WatchAndrioS.apk",
-  "sha256": "d2c8b5587c7e4e4bc566b34011cbf8fb30d23785a9cb429a2ded0b13da55ff2d",
-  "notes": "Cadran Watch AndrioS installé par l'appli (4 styles, 8 couleurs, changeable depuis l'iPhone) · boutons Trouver remontés · page Santé refaite · Connexion en indigo · Nouveautés repliables"
+ "versionCode": 50,
+ "versionName": "0.45",
+ "apk": "WatchAndrioS.apk",
+ "sha256": "4796eb6c9c78bb0659290a1377704a865aabb03c8288e1a466e03e9bc8e0eda2",
+ "notes": "Écran qui ne reste plus allumé sur le chargeur · notifications sans allumer l'écran en charge · musique : relance de la lecture quand Health ouvre Spotify"
 }
