@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.38",
+  "versionCode": 44,
+  "versionName": "0.39",
   "apk": "WatchAndrioS.apk",
-  "sha256": "740902e8faa0ea83efcb92449e74cac05d15f9e304ca1fb816caa4828f23e61a",
-  "notes": "La tuile Trouver mon iPhone fait sonner l'iPhone dès qu'on la touche. Retouches du design (anneaux, phases du sommeil)."
+  "sha256": "b6cf6a2826b8dfbb0708a5b67ab39895bcb2620a389782b3ded6b55456f73f88",
+  "notes": "Mise à jour ouverte directement depuis l'iPhone et appli relancée après installation · écran « La montre sonne » avec Arrêter · arrêt de la sonnerie de l'iPhone depuis la montre · Trouver : plus de faux « iPhone non connecté » · nouvelles icônes du menu · Redémarrer / Forcer l'arrêt (montre et iPhone)"
 }
