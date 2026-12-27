@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.43",
+  "versionCode": 49,
+  "versionName": "0.44",
   "apk": "WatchAndrioS.apk",
-  "sha256": "4417db7dfeb13291b23aa26319986b9a3c3bd43afa2346de6e8fa87a2e8525fc",
-  "notes": "Tuile Trouver avec boutons Sonner / croix rouge · tuiles à jour à chaque connexion · nouvelle icône Connexion · Santé aujourd'hui refaite · musique : relance du dernier lecteur · cadran : confirmation à l'iPhone"
+  "sha256": "d2c8b5587c7e4e4bc566b34011cbf8fb30d23785a9cb429a2ded0b13da55ff2d",
+  "notes": "Cadran Watch AndrioS installé par l'appli (4 styles, 8 couleurs, changeable depuis l'iPhone) · boutons Trouver remontés · page Santé refaite · Connexion en indigo · Nouveautés repliables"
 }
