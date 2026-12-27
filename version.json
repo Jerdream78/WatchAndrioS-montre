@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.35",
+  "versionCode": 41,
+  "versionName": "0.36",
   "apk": "WatchAndrioS.apk",
-  "sha256": "3d1a630754feef4f4d32f6b79b11d27d40253a115968dfe91edf8fef71ccbda7",
-  "notes": "Nouveau design (menu, sommeil, boutons, cartes), tuiles Trouver mon iPhone et Santé du jour, complication Pas, batterie : micro de nuit adaptatif et moins de réveils."
+  "sha256": "1ab645d8e1117b6c8ee0c452bbcb7ad3e32341268acf80e58d282db309efe873",
+  "notes": "Sommeil : la montre se réveille 5 s toutes les 5 min pour ne plus perdre de tranches la nuit. Contient aussi le nouveau design, les tuiles Trouver et Santé du jour, la complication Pas et les réglages batterie de la 0.35."
 }
