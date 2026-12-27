@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.39",
+  "versionCode": 45,
+  "versionName": "0.40",
   "apk": "WatchAndrioS.apk",
-  "sha256": "b6cf6a2826b8dfbb0708a5b67ab39895bcb2620a389782b3ded6b55456f73f88",
-  "notes": "Mise à jour ouverte directement depuis l'iPhone et appli relancée après installation · écran « La montre sonne » avec Arrêter · arrêt de la sonnerie de l'iPhone depuis la montre · Trouver : plus de faux « iPhone non connecté » · nouvelles icônes du menu · Redémarrer / Forcer l'arrêt (montre et iPhone)"
+  "sha256": "cea5422a4caaa978138019da854a4708a22ecc4343c765c5cdbe2fb64889f621",
+  "notes": "Localiser : la montre sonne fort (son d'alarme, même en silencieux) avec l'écran Arrêter · Redémarrer et Forcer l'arrêt depuis l'iPhone fonctionnent · page Nouveautés dans le menu"
 }
