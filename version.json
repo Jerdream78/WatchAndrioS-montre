@@ -1,7 +1,7 @@
 {
- "versionCode": 56,
- "versionName": "0.51",
- "apk": "WatchAndrioS.apk",
- "sha256": "cdec10f2283881d6e5cbd268456673f00c592c01c95bbab4c462c72a5bd93e03",
- "notes": "Changement de cadran depuis l'iPhone corrigé (NullPointerException) · durée d'écran allumé en charge notée dans le journal"
+  "versionCode": 57,
+  "versionName": "0.52",
+  "apk": "WatchAndrioS.apk",
+  "sha256": "ba81c69c0fb3ccf2de2354d41987bf6e4e1948e98093c4d3af67e713706d5914",
+  "notes": "Sur le chargeur, retour au cadran pour laisser l'écran de charge Samsung s'afficher et s'éteindre ; Tests et Mise à jour ne rallument plus l'écran."
 }
