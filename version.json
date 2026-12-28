@@ -1,7 +1,7 @@
 {
- "versionCode": 50,
- "versionName": "0.45",
+ "versionCode": 51,
+ "versionName": "0.46",
  "apk": "WatchAndrioS.apk",
- "sha256": "4796eb6c9c78bb0659290a1377704a865aabb03c8288e1a466e03e9bc8e0eda2",
- "notes": "Écran qui ne reste plus allumé sur le chargeur · notifications sans allumer l'écran en charge · musique : relance de la lecture quand Health ouvre Spotify"
+ "sha256": "bf3d6d08a73c427b3139685b3396a03aab76cb75403d5182c29952120cddf3b8",
+ "notes": "Nouvel écran Tests santé · le journal note retrait/remise au poignet et verrouillage"
 }
