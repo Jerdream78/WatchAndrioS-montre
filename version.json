@@ -1,7 +1,7 @@
 {
- "versionCode": 51,
- "versionName": "0.46",
+ "versionCode": 52,
+ "versionName": "0.47",
  "apk": "WatchAndrioS.apk",
- "sha256": "bf3d6d08a73c427b3139685b3396a03aab76cb75403d5182c29952120cddf3b8",
- "notes": "Nouvel écran Tests santé · le journal note retrait/remise au poignet et verrouillage"
+ "sha256": "3704c8036d8a708ea69369d30415c8089505d98c17b4913091164dbabd2a1027",
+ "notes": "Mise à jour par le Bluetooth de l'iPhone (sans Wi-Fi) · économie de batterie : mesures envoyées par paquets, réveils de nuit plus courts"
 }
