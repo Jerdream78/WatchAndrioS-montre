@@ -1,7 +1,7 @@
 {
- "versionCode": 55,
- "versionName": "0.50",
+ "versionCode": 56,
+ "versionName": "0.51",
  "apk": "WatchAndrioS.apk",
- "sha256": "8d9cf602a455d1b8d51ac20f0d25779fdd058687fe2bc77d2a8b92970c2c3b1a",
- "notes": "Pas de recherche Wi-Fi pendant un envoi Bluetooth · composition : valeurs notées dans le journal en cas de délai dépassé"
+ "sha256": "cdec10f2283881d6e5cbd268456673f00c592c01c95bbab4c462c72a5bd93e03",
+ "notes": "Changement de cadran depuis l'iPhone corrigé (NullPointerException) · durée d'écran allumé en charge notée dans le journal"
 }
