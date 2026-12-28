@@ -1,7 +1,7 @@
 {
- "versionCode": 53,
- "versionName": "0.48",
+ "versionCode": 54,
+ "versionName": "0.49",
  "apk": "WatchAndrioS.apk",
- "sha256": "c1fd31d4e573abd127b4120c13937a64a3311412d849047dbc4cf472ed4fdfa9",
- "notes": "Version sous le titre et mise à jour disponible signalée sur la montre · choix Bluetooth (iPhone) ou Wi-Fi sur l'écran Mise à jour · jours et mois dans la langue de la montre"
+ "sha256": "14dfc3f21520d4b0670557da2a9b5366df5ac9a56b41eedaa91997340480bdeb",
+ "notes": "Appel raccroché sur l'iPhone : l'écran d'appel de la montre se ferme · composition corporelle sans blocage à 99 % et schéma plus clair"
 }
