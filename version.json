@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "0.52",
+  "versionCode": 58,
+  "versionName": "0.53",
   "apk": "WatchAndrioS.apk",
-  "sha256": "ba81c69c0fb3ccf2de2354d41987bf6e4e1948e98093c4d3af67e713706d5914",
-  "notes": "Sur le chargeur, retour au cadran pour laisser l'écran de charge Samsung s'afficher et s'éteindre ; Tests et Mise à jour ne rallument plus l'écran."
+  "sha256": "b223f3ef8acf5150656f8e94b5a93472dbf7ddb15b7786c83de1f0557ce30c0a",
+  "notes": "Cadrans : couleur réglable sur la montre (Personnaliser › Couleur) ; cadran Sport corrigé (pas et batterie ne passent plus sous les arcs)."
 }
