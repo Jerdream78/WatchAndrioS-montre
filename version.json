@@ -1,7 +1,7 @@
 {
- "versionCode": 52,
- "versionName": "0.47",
+ "versionCode": 53,
+ "versionName": "0.48",
  "apk": "WatchAndrioS.apk",
- "sha256": "3704c8036d8a708ea69369d30415c8089505d98c17b4913091164dbabd2a1027",
- "notes": "Mise à jour par le Bluetooth de l'iPhone (sans Wi-Fi) · économie de batterie : mesures envoyées par paquets, réveils de nuit plus courts"
+ "sha256": "c1fd31d4e573abd127b4120c13937a64a3311412d849047dbc4cf472ed4fdfa9",
+ "notes": "Version sous le titre et mise à jour disponible signalée sur la montre · choix Bluetooth (iPhone) ou Wi-Fi sur l'écran Mise à jour · jours et mois dans la langue de la montre"
 }
