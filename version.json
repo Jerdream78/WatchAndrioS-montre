@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "0.54",
+  "versionCode": 60,
+  "versionName": "0.55",
   "apk": "WatchAndrioS.apk",
-  "sha256": "0feff6f450b865b9aa8fa714d7a95a50bf6b13b2ee942881f528326079db7284",
-  "notes": "Cadran changé directement depuis l'iPhone (après une autorisation unique), bouton Ouvrir le lecteur sur l'iPhone, pourcentage de mise à jour, année dans le sommeil, raisons des mesures manquées."
+  "sha256": "98c90e60cb601fc741f4322abb3c8e9de3066bd992df6284b52908a9f00871b0",
+  "notes": "Cadrans : demande d'autorisation d'affichage fiable sur la montre, ensuite changement direct depuis l'iPhone."
 }
