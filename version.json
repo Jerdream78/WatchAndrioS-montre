@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "0.53",
+  "versionCode": 59,
+  "versionName": "0.54",
   "apk": "WatchAndrioS.apk",
-  "sha256": "b223f3ef8acf5150656f8e94b5a93472dbf7ddb15b7786c83de1f0557ce30c0a",
-  "notes": "Cadrans : couleur réglable sur la montre (Personnaliser › Couleur) ; cadran Sport corrigé (pas et batterie ne passent plus sous les arcs)."
+  "sha256": "0feff6f450b865b9aa8fa714d7a95a50bf6b13b2ee942881f528326079db7284",
+  "notes": "Cadran changé directement depuis l'iPhone (après une autorisation unique), bouton Ouvrir le lecteur sur l'iPhone, pourcentage de mise à jour, année dans le sommeil, raisons des mesures manquées."
 }
