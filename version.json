@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "0.57",
+  "versionCode": 63,
+  "versionName": "0.58",
   "apk": "WatchAndrioS.apk",
-  "sha256": "06a28c77d26000a1d75a87d01e0eff4a8a84b9dfe60de1d4bbb7804ba681b812",
-  "notes": "Nouveau design des séances, mise à jour seulement avec 30 % de batterie (ou en charge), estimation de la nuit avec et sans micro."
+  "sha256": "9d700b0f457725b23c175f353ff0c19ce5a92cb8af49f30eb50131f2ac6440ce",
+  "notes": "Nouvelle appli Carte : position GPS de la montre, carte et trajet dessinés par l'iPhone."
 }
