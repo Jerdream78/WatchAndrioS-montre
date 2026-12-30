@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "0.55",
+  "versionCode": 61,
+  "versionName": "0.56",
   "apk": "WatchAndrioS.apk",
-  "sha256": "98c90e60cb601fc741f4322abb3c8e9de3066bd992df6284b52908a9f00871b0",
-  "notes": "Cadrans : demande d'autorisation d'affichage fiable sur la montre, ensuite changement direct depuis l'iPhone."
+  "sha256": "92c4f79f6dedde8a74c3e9e17b78f0211eb03ba80fe16193fd571941f3ef4d6b",
+  "notes": "Cadrans : demande d'autorisation fiable. Sommeil : micro seulement si batterie ≥ 50 %, batterie notée chaque heure."
 }
