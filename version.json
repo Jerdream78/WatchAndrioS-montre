@@ -1,7 +1,7 @@
 {
- "versionCode": 65,
- "versionName": "0.60",
+ "versionCode": 66,
+ "versionName": "0.61",
  "apk": "WatchAndrioS.apk",
- "sha256": "6e56a635ae37ad0afaed563a80991cab784445e5a4cdf1bb5fc77ee636b57494",
- "notes": "Itinéraire à pied guidé depuis l'iPhone, carte fluide avec le GPS de la montre, aide pour le cadran, écran allumé pendant les mises à jour."
+ "sha256": "b2fca13dfad88b5e186a8ef230ec472c028e27e3a26e58f398bb6c2bd56af803",
+ "notes": "Mise à jour lancée toute seule depuis l'iPhone, page ouverte une fois puis écran éteint normalement, pourcentage dans une notification."
 }
