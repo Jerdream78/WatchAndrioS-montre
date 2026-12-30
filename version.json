@@ -1,7 +1,7 @@
 {
- "versionCode": 66,
- "versionName": "0.61",
+ "versionCode": 67,
+ "versionName": "0.62",
  "apk": "WatchAndrioS.apk",
- "sha256": "b2fca13dfad88b5e186a8ef230ec472c028e27e3a26e58f398bb6c2bd56af803",
- "notes": "Mise à jour lancée toute seule depuis l'iPhone, page ouverte une fois puis écran éteint normalement, pourcentage dans une notification."
+ "sha256": "a528217cf88b1ec076d0eee3d781e979af007ee7baeaaadc54f3ea6b632f4497",
+ "notes": "Carte : boutons + et −, lunette, ✕ pour fermer. Tuile Carte et itinéraire, bouton Ouvrir sur l'iPhone sur la tuile Musique, toutes les tuiles à jour."
 }
