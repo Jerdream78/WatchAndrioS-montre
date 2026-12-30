@@ -1,7 +1,7 @@
 {
- "versionCode": 68,
- "versionName": "0.63",
+ "versionCode": 69,
+ "versionName": "0.64",
  "apk": "WatchAndrioS.apk",
- "sha256": "15bafaef58500a2c092533d30afde8ad929d6a5daf7249f9bab80761ea663e6c",
- "notes": "Après la mise à jour, Watch AndrioS s'ouvre tout seul sur la montre."
+ "sha256": "2c04bdc62807dc269ca2fccbd849913208690707b9cd369dda15559d5729314c",
+ "notes": "Carte nette et plus rapide (HEIF), boussole et direction, rue en entier, musique : lecture redemandée après ouverture du lecteur."
 }
