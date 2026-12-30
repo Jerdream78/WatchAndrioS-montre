@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "0.56",
+  "versionCode": 62,
+  "versionName": "0.57",
   "apk": "WatchAndrioS.apk",
-  "sha256": "92c4f79f6dedde8a74c3e9e17b78f0211eb03ba80fe16193fd571941f3ef4d6b",
-  "notes": "Cadrans : demande d'autorisation fiable. Sommeil : micro seulement si batterie ≥ 50 %, batterie notée chaque heure."
+  "sha256": "06a28c77d26000a1d75a87d01e0eff4a8a84b9dfe60de1d4bbb7804ba681b812",
+  "notes": "Nouveau design des séances, mise à jour seulement avec 30 % de batterie (ou en charge), estimation de la nuit avec et sans micro."
 }
