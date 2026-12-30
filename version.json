@@ -1,7 +1,7 @@
 {
- "versionCode": 67,
- "versionName": "0.62",
+ "versionCode": 68,
+ "versionName": "0.63",
  "apk": "WatchAndrioS.apk",
- "sha256": "a528217cf88b1ec076d0eee3d781e979af007ee7baeaaadc54f3ea6b632f4497",
- "notes": "Carte : boutons + et −, lunette, ✕ pour fermer. Tuile Carte et itinéraire, bouton Ouvrir sur l'iPhone sur la tuile Musique, toutes les tuiles à jour."
+ "sha256": "15bafaef58500a2c092533d30afde8ad929d6a5daf7249f9bab80761ea663e6c",
+ "notes": "Après la mise à jour, Watch AndrioS s'ouvre tout seul sur la montre."
 }
