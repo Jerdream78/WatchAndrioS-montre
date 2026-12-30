@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "0.58",
-  "apk": "WatchAndrioS.apk",
-  "sha256": "9d700b0f457725b23c175f353ff0c19ce5a92cb8af49f30eb50131f2ac6440ce",
-  "notes": "Nouvelle appli Carte : position GPS de la montre, carte et trajet dessinés par l'iPhone."
+ "versionCode": 64,
+ "versionName": "0.59",
+ "apk": "WatchAndrioS.apk",
+ "sha256": "ab8a4125578b3e149523ffc7af9aec2285858e88b275a758131c0fb1e133b571",
+ "notes": "Cadrans : une seule installation à la fois (le cadran affiché ne se perd plus). Carte : position approximative en intérieur et journal détaillé."
 }
