@@ -1,7 +1,7 @@
 {
- "versionCode": 70,
- "versionName": "0.65",
+ "versionCode": 71,
+ "versionName": "0.66",
  "apk": "WatchAndrioS.apk",
- "sha256": "6f9618ac1682be460f3d6128324158122ff3d357add8e99f6a97b52f9b1a4386",
- "notes": "Carte qui s'affiche à nouveau, musique pilotable (abonnement aux commandes de l'iPhone)."
+ "sha256": "3f077f6cb95cf9d690ec5f09adbcfd58ee2e52ddb1b8c6c7d7d662e9f53db51e",
+ "notes": "Carte immédiate avec la position de l'iPhone tant que la montre n'a pas de GPS ; lecture directe si Spotify est prêt ; tuile Musique avec Pause pendant la lecture."
 }
