@@ -1,7 +1,7 @@
 {
- "versionCode": 69,
- "versionName": "0.64",
+ "versionCode": 70,
+ "versionName": "0.65",
  "apk": "WatchAndrioS.apk",
- "sha256": "2c04bdc62807dc269ca2fccbd849913208690707b9cd369dda15559d5729314c",
- "notes": "Carte nette et plus rapide (HEIF), boussole et direction, rue en entier, musique : lecture redemandée après ouverture du lecteur."
+ "sha256": "6f9618ac1682be460f3d6128324158122ff3d357add8e99f6a97b52f9b1a4386",
+ "notes": "Carte qui s'affiche à nouveau, musique pilotable (abonnement aux commandes de l'iPhone)."
 }
