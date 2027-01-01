@@ -1,7 +1,7 @@
 {
- "versionCode": 73,
- "versionName": "0.68",
+ "versionCode": 74,
+ "versionName": "0.69",
  "apk": "WatchAndrioS.apk",
- "sha256": "75d193038861e5ee2219ec3ea7a5653c5940c6b2d2c07302be8c4fed8f1fce78",
- "notes": "Sommeil : démarrage et arrêt à la main toujours possibles avec la détection automatique ; nuit manuelle : « Terminer la nuit ? » après 30 min éveillé ; pas de relance auto 2 h après un arrêt à la main."
+ "sha256": "f9d5243195afbb0ab4b99abdf8cbe1d7e3411519aa8815bc519db978136e65ac",
+ "notes": "Mise à jour : seulement le pourcentage pendant la réception ou le téléchargement, puis « Installer ? » tout de suite (fini le blocage à 99 %)."
 }
