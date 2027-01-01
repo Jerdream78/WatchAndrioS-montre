@@ -1,7 +1,7 @@
 {
- "versionCode": 71,
- "versionName": "0.66",
+ "versionCode": 72,
+ "versionName": "0.67",
  "apk": "WatchAndrioS.apk",
- "sha256": "3f077f6cb95cf9d690ec5f09adbcfd58ee2e52ddb1b8c6c7d7d662e9f53db51e",
- "notes": "Carte immédiate avec la position de l'iPhone tant que la montre n'a pas de GPS ; lecture directe si Spotify est prêt ; tuile Musique avec Pause pendant la lecture."
+ "sha256": "742f7204ef6ea584179f25044f3e9a99e14c26357309b000ccc098f3ace89781",
+ "notes": "Sommeil détecté automatiquement (réveil court = même nuit), rapport du matin, alerte de pouls avec question, objectifs du jour, tuiles Météo, Ma voiture et Objectifs, réponses rapides modifiables."
 }
