@@ -1,7 +1,7 @@
 {
- "versionCode": 72,
- "versionName": "0.67",
+ "versionCode": 73,
+ "versionName": "0.68",
  "apk": "WatchAndrioS.apk",
- "sha256": "742f7204ef6ea584179f25044f3e9a99e14c26357309b000ccc098f3ace89781",
- "notes": "Sommeil détecté automatiquement (réveil court = même nuit), rapport du matin, alerte de pouls avec question, objectifs du jour, tuiles Météo, Ma voiture et Objectifs, réponses rapides modifiables."
+ "sha256": "75d193038861e5ee2219ec3ea7a5653c5940c6b2d2c07302be8c4fed8f1fce78",
+ "notes": "Sommeil : démarrage et arrêt à la main toujours possibles avec la détection automatique ; nuit manuelle : « Terminer la nuit ? » après 30 min éveillé ; pas de relance auto 2 h après un arrêt à la main."
 }
