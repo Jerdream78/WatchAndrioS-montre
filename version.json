@@ -1,7 +1,7 @@
 {
- "versionCode": 74,
- "versionName": "0.69",
+ "versionCode": 75,
+ "versionName": "0.70",
  "apk": "WatchAndrioS.apk",
- "sha256": "f9d5243195afbb0ab4b99abdf8cbe1d7e3411519aa8815bc519db978136e65ac",
- "notes": "Mise à jour : seulement le pourcentage pendant la réception ou le téléchargement, puis « Installer ? » tout de suite (fini le blocage à 99 %)."
+ "sha256": "57b8fef69440b814da290536210f40dadeb3ff59449903bba3549a283811f496",
+ "notes": "Sommeil profond recalculé (cœur comparé à l'heure autour, régularité, premiers cycles, blocs de 10 min ; anciennes nuits recalculées). Accueil de la montre : les trois anneaux des objectifs."
 }
