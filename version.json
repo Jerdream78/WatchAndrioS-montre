@@ -1,7 +1,7 @@
 {
- "versionCode": 75,
- "versionName": "0.70",
+ "versionCode": 76,
+ "versionName": "0.71",
  "apk": "WatchAndrioS.apk",
- "sha256": "57b8fef69440b814da290536210f40dadeb3ff59449903bba3549a283811f496",
- "notes": "Sommeil profond recalculé (cœur comparé à l'heure autour, régularité, premiers cycles, blocs de 10 min ; anciennes nuits recalculées). Accueil de la montre : les trois anneaux des objectifs."
+ "sha256": "d1e630c7488224b01efe22df9dbd7cedaddff4292d4861694b649517d6a01a82",
+ "notes": "La carte se ferme avec l'itinéraire et au début de la nuit (GPS coupé) ; journal de nuit : ce qui consomme, heure par heure."
 }
