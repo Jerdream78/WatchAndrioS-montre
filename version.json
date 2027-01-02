@@ -1,7 +1,7 @@
 {
- "versionCode": 76,
- "versionName": "0.71",
+ "versionCode": 77,
+ "versionName": "0.72",
  "apk": "WatchAndrioS.apk",
- "sha256": "d1e630c7488224b01efe22df9dbd7cedaddff4292d4861694b649517d6a01a82",
- "notes": "La carte se ferme avec l'itinéraire et au début de la nuit (GPS coupé) ; journal de nuit : ce qui consomme, heure par heure."
+ "sha256": "5fb7e8140f8ff4ae4bec8f2aa20dcf079c95749463f2eacbc9999b439ed76f5c",
+ "notes": "Arrêt d'itinéraire fiable (carte et GPS vraiment coupés), cœur mesuré toutes les 5 min la nuit, composition du corps sans attente à 99 %."
 }
