@@ -1,7 +1,7 @@
 {
- "versionCode": 81,
- "versionName": "0.76",
+ "versionCode": 82,
+ "versionName": "0.77",
  "apk": "WatchAndrioS.apk",
- "sha256": "0ed32c7bdcb6f5fbf5199a7cbc2ee681a3979236e44abfe5190b278f040be97f",
- "notes": "Cadran : les 4 styles dans le même cadran, à choisir sur la montre (appui long › Personnaliser › Style)."
+ "sha256": "d7da433ea15f850c978ece1d68c66eb8d109170cb8e76c30f407d297f8d045ac",
+ "notes": "Cadran : 3 infos au choix (appui long › Personnaliser › Info 1, 2, 3) : cœur, pas, batterie, météo, objectif, date."
 }
