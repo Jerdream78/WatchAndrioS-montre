@@ -1,7 +1,7 @@
 {
- "versionCode": 77,
- "versionName": "0.72",
+ "versionCode": 78,
+ "versionName": "0.73",
  "apk": "WatchAndrioS.apk",
- "sha256": "5fb7e8140f8ff4ae4bec8f2aa20dcf079c95749463f2eacbc9999b439ed76f5c",
- "notes": "Arrêt d'itinéraire fiable (carte et GPS vraiment coupés), cœur mesuré toutes les 5 min la nuit, composition du corps sans attente à 99 %."
+ "sha256": "1a0f6d286d25c0c262931ce0f12520b10bb9361969976a92883b56da6c45df84",
+ "notes": "Nouvelles couleurs du sommeil (pêche, turquoise, lavande, violet profond)."
 }
