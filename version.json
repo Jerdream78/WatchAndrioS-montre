@@ -1,7 +1,7 @@
 {
- "versionCode": 78,
- "versionName": "0.73",
+ "versionCode": 79,
+ "versionName": "0.74",
  "apk": "WatchAndrioS.apk",
- "sha256": "1a0f6d286d25c0c262931ce0f12520b10bb9361969976a92883b56da6c45df84",
- "notes": "Nouvelles couleurs du sommeil (pêche, turquoise, lavande, violet profond)."
+ "sha256": "8e22ea3cb7c24ab2cf2d92e8034bcebc0348b458aaded0b01b7704e47425708a",
+ "notes": "Mise à jour : bouton « Installer maintenant » à 100 % et notification « Mise à jour prête » si la montre était verrouillée."
 }
