@@ -1,7 +1,7 @@
 {
- "versionCode": 80,
- "versionName": "0.75",
+ "versionCode": 81,
+ "versionName": "0.76",
  "apk": "WatchAndrioS.apk",
- "sha256": "1105a0bfd57581e40e2597b53dab4e94627e67a04b60b2b6962d9a18ad9bffc3",
- "notes": "Carte plus large à faire glisser au doigt (◎ pour se recentrer) et rue actuelle affichée."
+ "sha256": "0ed32c7bdcb6f5fbf5199a7cbc2ee681a3979236e44abfe5190b278f040be97f",
+ "notes": "Cadran : les 4 styles dans le même cadran, à choisir sur la montre (appui long › Personnaliser › Style)."
 }
